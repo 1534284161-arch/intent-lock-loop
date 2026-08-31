@@ -1,0 +1,6 @@
+interface:
+  display_name: "意图锁定循环"
+  short_description: "用选择式澄清锁定真实需求并减少返工"
+  default_prompt: "Use $intent-lock-loop to clarify my request before execution."
+policy:
+  allow_implicit_invocation: true
